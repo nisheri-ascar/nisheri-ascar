@@ -6,10 +6,10 @@ systems/gamedev tinkerer — Linux internals, C/Python, and building things that
 ---
 
 ### currently working on
+
+- 👀 *startup...!!*
+
 - 🥁 [kurisu](https://github.com/nisheri-ascar/kurisu) - Discord bot for remotely manaing a Minecraft server — async Python, deployed on Koyeb
-
-- 🧱 - Flask backend + frontend, built with a small team (massive goats! [@vlad0x-svg](https://www.github.com/vlad0x-svg) and [@judeako402](https://www.github.com/judeako402-dotcom))
-
 
 - 🐧 tinkering with a Wayland desktop on Void Linux (SwayFX, waybar, conky)
 
