@@ -32,7 +32,7 @@ systems/gamedev tinkerer — Linux internals, C/Python, and building things that
 ---
 
 ### stack
-`C` · `C++` · `Rust` · `Python` · `Linux` · `Docker` · `Git`
+`C` · `Python` · `Linux` · `Docker` · `Git`
 
 ### My laptop
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/07726a60-5b99-45b6-b903-e9c10d17f6d5" />
