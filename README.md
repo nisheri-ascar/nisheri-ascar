@@ -6,9 +6,14 @@ systems/gamedev tinkerer — Linux internals, C/Python, and building things that
 ---
 
 ### currently working on
-- 🥁 [kurisu](https://github.com/nisheri-ascar/kurisu) - Discord bot for remotely managing a Minecraft server — async Python, deployed on Koyeb
-- 🧱 **CMU UFD Booth freedom wall** - Flask backend + frontend, built with a small team (massive goats! @vlad0x-svg and @judeako402)
+- 🥁 [kurisu](https://github.com/nisheri-ascar/kurisu) - Discord bot for remotely manaing a Minecraft server — async Python, deployed on Koyeb
+
+- 🧱 [CMU UFD Booth freedom wall](https://bsitcmu-26-27.github.io/ufd-26-freedom-wall/) - Flask backend + frontend, built with a small team (massive goats! [@vlad0x-svg](https://www.github.com/vlad0x-svg) and [@judeako402](https://www.github.com/judeako402-dotcom))
+
+- [CISCSpaceSync](https://ciscspacesync.vercel.app/) - Website we made for *Prompt-Pulse Competition* in our department, won as Champion! ([@Mchru0](https://www.github.com/Mchru0), [@Jasphel](https://www.github.com/Jasphel), [@sixeyes-exe](https://www.github.com/sixeyes-exe) love y'all🥹❤️)
+
 - 🐧 tinkering with a Wayland desktop on Void Linux (SwayFX, waybar, conky)
+
 - 🪻 *working privately* relating to plants!!
 
 ---
