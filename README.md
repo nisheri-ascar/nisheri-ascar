@@ -21,10 +21,10 @@ systems/gamedev tinkerer — Linux internals, C/Python, and building things that
 
 | project | what it is |
 |---|---|
-| [CISCSpaceSync](https://ciscspacesync.vercel.app/) |  Website we made for *Prompt-Pulse Competition* in our department, won as Champion! ([@Mchru0](https://www.github.com/Mchru0), [@Jasphel](https://www.github.com/Jasphel), [@sixeyes-exe](https://www.github.com/sixeyes-exe) love y'all🥹❤️) |
+| [CISCSpaceSync](https://ciscspacesync.vercel.app/) (Demo) |  Website we made for *Prompt-Pulse Competition* in our department, won as Champion! ([@Mchru0](https://www.github.com/Mchru0), [@Jasphel](https://www.github.com/Jasphel), [@sixeyes-exe](https://www.github.com/sixeyes-exe) love y'all🥹❤️) |
 | [CMU UFD Booth freedom wall](https://bsitcmu-26-27.github.io/ufd-26-freedom-wall/) |  Flask backend + frontend, built with a small team (massive goats! [@vlad0x-svg](https://www.github.com/vlad0x-svg) and [@judeako402](https://www.github.com/judeako402-dotcom)) |
-| [WaterSpinachLSystemResearch](https://github.com/nisheri-ascar/WaterSpinachLSystemResearch) | L-Systems research modeling plant growth — my first paid programming work |
 | [shuna-backend](https://github.com/bsitcmu-26-27/shuna-backend) | Flask API for a CMU booth project — image handling, passcode auth, Dockerized |
+| [WaterSpinachLSystemResearch](https://github.com/nisheri-ascar/WaterSpinachLSystemResearch) | L-Systems research modeling plant growth — my first paid programming work |
 | [unidentified-rhythm-game](https://github.com/nisheri-ascar/unidentified-rhythm-game) | Keiagi!, a Taiko clone in C — real-time audio/timing |
 | [Minecraft-On-Koyeb](https://github.com/nisheri-ascar/Minecraft-On-Koyeb) | Running a Minecraft server on free-tier resource limits — Java + Docker |
 | [void-packages #58820](https://github.com/void-linux/void-packages/pull/58820) | Patch adding Wayland support to conky |
