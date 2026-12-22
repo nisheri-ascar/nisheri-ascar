@@ -2,6 +2,8 @@
 
 systems/gamedev tinkerer — Linux internals, C/Python, and building things that run on too little RAM.
 
+*all of my projects made without AI assistance exist on my [Codeberg profile](https://codeberg.org/nisheri-ascar), go check those out!*
+
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
 ---
 
