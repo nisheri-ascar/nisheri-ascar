@@ -1,8 +1,14 @@
-# hey, i'm nisheri-ascar 👋
+# hiya!~ i'm nisheri-ascar 👋
 
-systems/gamedev tinkerer — Linux internals, C/Python, and building things that run on too little RAM.
+I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and building things that run on too little RAM. Sometimes I dabble on networking and website development!
 
-![uhhh](cae79c64-c63b-46ef-83ae-1e2256e3bfcb.gif)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nisheri-ascar/nisheri-ascar/refs/heads/main/cae79c64-c63b-46ef-83ae-1e2256e3bfcb.gif" width="450" height="400" alt="Profile GIF" />
+  <br>
+  <i>oc by <a href="https://www.instagram.com/caru_c1_">@caru_c1</a></i>
+</p>
+
+---
 *all of my projects made without AI assistance exist on my [Codeberg profile](https://codeberg.org/nisheri-ascar), go check those out!*
 
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
@@ -10,7 +16,7 @@ systems/gamedev tinkerer — Linux internals, C/Python, and building things that
 
 ### currently working on
 
-- 👀 *startup...!!*
+- ⚕️ Medisina App (WIP) - A collaborative project for our startup, coming soon!
 
 - 🥁 [kurisu](https://github.com/nisheri-ascar/kurisu) - Discord bot for remotely manaing a Minecraft server — async Python, deployed on Koyeb
 
@@ -30,7 +36,7 @@ systems/gamedev tinkerer — Linux internals, C/Python, and building things that
 | [WaterSpinachLSystemResearch](https://github.com/nisheri-ascar/WaterSpinachLSystemResearch) | L-Systems research modeling plant growth — my first paid programming work |
 | [unidentified-rhythm-game](https://github.com/nisheri-ascar/unidentified-rhythm-game) | Keiagi!, a Taiko clone in C — real-time audio/timing |
 | [Minecraft-On-Koyeb](https://github.com/nisheri-ascar/Minecraft-On-Koyeb) | Running a Minecraft server on free-tier resource limits — Java + Docker |
-| [void-packages #58820](https://github.com/void-linux/void-packages/pull/58820) | Patch adding Wayland support to conky |
+
 
 ---
 
