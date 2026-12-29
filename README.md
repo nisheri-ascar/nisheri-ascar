@@ -9,12 +9,15 @@ I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and b
 </p>
 
 ---
+### 🎀 contribution stats 🎀
 
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
 
+my languages: `C` · `Python` · `Linux` · `Docker` · `Git`
+
 ---
 
-### currently working on
+### 🎀 currently working on 🎀
 
 - ⚕️ Medisina App (WIP) - A collaborative project for our startup, coming soon!
 
@@ -41,9 +44,6 @@ I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and b
 
 
 ---
-
-### 🎀 stack 🎀
-`C` · `Python` · `Linux` · `Docker` · `Git`
 
 ### 🎀 My laptop 🎀
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/07726a60-5b99-45b6-b903-e9c10d17f6d5" />
