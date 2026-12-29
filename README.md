@@ -1,4 +1,4 @@
-# hiya!~ i'm nisheri-ascar 👋
+# 🎀 hiya!~ i'm nisheri-ascar 👋 🎀
 
 I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and building things that run on too little RAM. Sometimes I dabble on networking and website development!
 
@@ -9,9 +9,9 @@ I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and b
 </p>
 
 ---
-*all of my projects made without AI assistance exist on my [Codeberg profile](https://codeberg.org/nisheri-ascar), go check those out!*
 
 <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak" /></a>
+
 ---
 
 ### currently working on
@@ -24,9 +24,11 @@ I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and b
 
 - 🪻 *working privately* relating to plants!!
 
+*all of my projects made without AI assistance exist on my [Codeberg profile](https://codeberg.org/nisheri-ascar), go check those out!*
+
 ---
 
-### featured projects
+### 🎀 featured projects 🎀
 
 | project | what it is |
 |---|---|
@@ -40,10 +42,10 @@ I'm a systems enthusiast that focuses mostly on Linux internals, C/Python, and b
 
 ---
 
-### stack
+### 🎀 stack 🎀
 `C` · `Python` · `Linux` · `Docker` · `Git`
 
-### My laptop
+### 🎀 My laptop 🎀
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/07726a60-5b99-45b6-b903-e9c10d17f6d5" />
 
 - Void Linux running on 2GB Celeron Laptop, changed the HDD onto SSD with the stuff I earned from Water Spinach research
